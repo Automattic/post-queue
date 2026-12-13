@@ -43,7 +43,7 @@ This allows for maintaining a steady flow of content, such as regularly publishi
 ### Prerequisites
 
 - Node.js and npm
-- WordPress development environment, such as [Studio](https://developer.wordpress.com/studio/).
+- WordPress development environment, such as [WordPress Studio](https://wordpress.studio/).
 
 ### Building the Plugin
 
@@ -72,7 +72,7 @@ npm run plugin-zip
 
 ### Running Tests
 
-If neccessary, a Docker setup is available for the WordPress tests, since they require MySQL, unlike Studio which uses SQLite.
+If neccessary, a Docker setup is available for the WordPress tests, since they require MySQL, unlike WordPress Studio, which uses SQLite.
 
 After installing Docker, run the following command to start the containers:
 ```bash
